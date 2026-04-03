@@ -1,0 +1,2 @@
+source /home/psilva/Development/esp32/ble_hid_proxy/build/bootloader/gdbinit/symbols
+source /home/psilva/Development/esp32/ble_hid_proxy/build/bootloader/gdbinit/connect

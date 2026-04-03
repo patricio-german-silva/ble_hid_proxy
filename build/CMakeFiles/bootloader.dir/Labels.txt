@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/psilva/Development/esp32/ble_hid_proxy/build/CMakeFiles/bootloader
+/home/psilva/Development/esp32/ble_hid_proxy/build/CMakeFiles/bootloader.rule
+/home/psilva/Development/esp32/ble_hid_proxy/build/CMakeFiles/bootloader-complete.rule
+/home/psilva/Development/esp32/ble_hid_proxy/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/psilva/Development/esp32/ble_hid_proxy/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/psilva/Development/esp32/ble_hid_proxy/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/psilva/Development/esp32/ble_hid_proxy/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/psilva/Development/esp32/ble_hid_proxy/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/psilva/Development/esp32/ble_hid_proxy/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/psilva/Development/esp32/ble_hid_proxy/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
